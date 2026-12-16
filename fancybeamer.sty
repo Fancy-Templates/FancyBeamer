@@ -611,7 +611,9 @@
         coltitle=foreground,coltext=foreground,
         before title={\setlength{\parskip}{0ex}\vphantom{/}\let\boxnumber\thetcbcounter\csname fancy@box@#5@titleprefix\endcsname},
         after title={\let\boxnumber\thetcbcounter\csname fancy@box@#5@titlesuffix\endcsname},
-        before upper={\parskip\z@\relax},
+        before upper={\parskip\z@\relax
+        \setlength{\abovedisplayskip}{0pt}
+        \setlength{\abovedisplayshortskip}{0pt}},
         box align=base,
         nobeforeafter,
         after skip balanced=4pt,
